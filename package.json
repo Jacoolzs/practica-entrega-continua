@@ -1,0 +1,11 @@
+{
+  "name": "practica-entrega-continua",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo contenerizada con Docker para practica de DevOps.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "license": "MIT"
+}
